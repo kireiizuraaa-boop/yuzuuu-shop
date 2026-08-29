@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yuzuuu Top Up | Top Up Game Favoritmu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --pink:#ff9fca;--pink-light:#ffe6f1;--purple:#9b7cff;--purple-dark:#7256df;
+  --white:#fff;--text:#302743;--muted:#766f85;--dark:#2a2038;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,sans-serif;background:#fff9fc;color:var(--text);overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 7%;position:absolute;top:0;width:100%;z-index:10}
+.logo{font-family:Montserrat,sans-serif;font-size:22px;font-weight:800;color:var(--purple-dark);letter-spacing:.4px}
+.logo span{color:#f27ab4}
+.nav-links{display:flex;gap:24px;font-size:14px;font-weight:600}
+.nav-links a:hover{color:#e965a6}
+.hero{min-height:100vh;padding:130px 7% 80px;display:flex;align-items:center;position:relative;overflow:hidden;background:
+radial-gradient(circle at 82% 22%,#ffc6e1 0,transparent 26%),
+radial-gradient(circle at 12% 85%,#d9ceff 0,transparent 25%),
+linear-gradient(135deg,#fff7fb,#f8f2ff 55%,#fff)}
+.hero:before,.hero:after{content:"✦";position:absolute;font-size:150px;color:#ffffff80;text-shadow:0 0 30px #d991ff;animation:float 5s ease-in-out infinite}
+.hero:before{right:8%;top:17%}.hero:after{left:55%;bottom:4%;font-size:85px;animation-delay:-2s}
+.hero-content{max-width:760px;position:relative;z-index:2}
+.badge{display:inline-block;padding:10px 18px;border-radius:999px;background:#ffffffc9;box-shadow:0 10px 30px #b57bca26;border:1px solid #ffffff;font-size:13px;font-weight:700;color:#925d91;margin-bottom:20px}
+h1,h2,h3{font-family:Montserrat,sans-serif}
+.hero h1{font-size:clamp(44px,7vw,82px);line-height:1.04;letter-spacing:-2px;margin-bottom:20px}
+.gradient{background:linear-gradient(90deg,#ef6dab,#8a6df0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:17px;line-height:1.8;max-width:650px;color:#6f687b}
+.btns{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 25px;border-radius:16px;font-weight:700;transition:.25s;border:1px solid transparent}
+.btn:hover{transform:translateY(-4px);box-shadow:0 14px 30px #9d62bc40}
+.btn-primary{color:white;background:linear-gradient(90deg,#f17eb5,#8e72ed);box-shadow:0 10px 25px #d66da144}
+.btn-light{background:#fff;color:#695b78;border-color:#f0e8f3}
+section{padding:90px 7%}
+.section-title{text-align:center;margin:0 auto 42px;max-width:650px}
+.section-title h2{font-size:clamp(28px,4vw,40px);margin-bottom:10px}
+.section-title p{color:var(--muted);line-height:1.7}
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px;max-width:1150px;margin:auto}
+.game-card,.feature-card,.step-card{background:#fff;border:1px solid #f1e8f1;border-radius:25px;box-shadow:0 12px 32px #563e6810;transition:.3s}
+.game-card{padding:25px 18px;text-align:center}
+.game-card:hover,.feature-card:hover{transform:translateY(-7px);box-shadow:0 18px 40px #8c5b851f;border-color:#edc8df}
+.game-icon{height:82px;width:82px;margin:0 auto 15px;border-radius:24px;display:grid;place-items:center;font-size:35px;background:linear-gradient(135deg,#ffe3ef,#e8e0ff);box-shadow:inset 0 0 18px #fff}
+.game-card h3{font-size:15px;margin-bottom:15px}
+.mini-btn{padding:9px 17px;border-radius:11px;color:#865ecf;background:#f2edff;font-size:12px;font-weight:700;display:inline-block}
+.features-wrap{background:linear-gradient(180deg,#fff,#fff7fb)}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:17px;max-width:1150px;margin:auto}
+.feature-card{padding:25px}
+.feature-icon{font-size:32px;margin-bottom:14px}.feature-card h3{font-size:16px;margin-bottom:8px}.feature-card p{font-size:13px;color:var(--muted);line-height:1.65}
+.promo{position:relative;overflow:hidden;text-align:center;color:white;background:linear-gradient(135deg,#5e3f8e,#a75ea8 48%,#ef79b2)}
+.promo:before{content:"✦ ✦ ✦";position:absolute;inset:auto -5% 20px auto;font-size:80px;opacity:.12;letter-spacing:25px}
+.promo .section-title p{color:#f9eafa}
+.offer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:15px;max-width:920px;margin:0 auto;position:relative}
+.offer{padding:24px 18px;border-radius:20px;background:#ffffff16;border:1px solid #ffffff30;backdrop-filter:blur(7px)}
+.offer strong{display:block;font-size:21px;font-family:Montserrat;margin-bottom:6px}.offer span{font-size:12px;color:#fcecf5}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:15px;max-width:1100px;margin:auto}
+.step-card{padding:25px 15px;text-align:center}
+.num{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;margin:0 auto 13px;color:#fff;background:linear-gradient(135deg,#f27fb8,#8f74eb);font-weight:800}
+.step-card h3{font-size:14px;margin-bottom:6px}.step-card p{font-size:12px;color:var(--muted);line-height:1.5}
+.cta{position:relative;overflow:hidden;text-align:center;background:radial-gradient(circle at 20% 20%,#ffd1e5,transparent 25%),radial-gradient(circle at 80% 80%,#d9d0ff,transparent 27%),linear-gradient(135deg,#fff4fa,#f7f2ff)}
+.cta h2{font-size:clamp(31px,5vw,48px);margin-bottom:12px}.cta p{color:var(--muted);margin-bottom:26px}
+footer{background:#281f36;color:#d8d1df;padding:36px 7%;display:flex;justify-content:space-between;align-items:center;gap:22px;flex-wrap:wrap;font-size:13px}
+footer strong{font-family:Montserrat;color:white;font-size:19px}footer a{margin-left:17px}footer a:hover{color:#ffb6d8}
+@keyframes float{50%{transform:translateY(-18px) rotate(8deg)}}
+@media(max-width:650px){nav{padding:0 5%}.nav-links{display:none}.hero{padding:120px 6% 70px}.hero p{font-size:15px}section{padding:65px 5%}.btn{width:100%}.btn-light{display:none}.section-title{margin-bottom:30px}footer{justify-content:center;text-align:center}}
+
+/* Mobile Legends Price List */
+.price-section{padding-top:20px;background:linear-gradient(180deg,#fff9fc,#fff)}
+.price-wrapper{max-width:1150px;margin:0 auto;background:#fff;border:1px solid #f0ddea;border-radius:30px;padding:32px;box-shadow:0 18px 50px #8c5b8515}
+.price-header{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-bottom:25px}
+.price-header h2{font-size:28px}.price-header p{color:var(--muted);font-size:13px;margin-top:5px}
+.price-note{padding:9px 14px;border-radius:999px;background:#fff0f7;color:#c85b92;font-size:12px;font-weight:700}
+.price-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.price-card{position:relative;padding:20px;border-radius:22px;background:linear-gradient(145deg,#fff,#fff8fc);border:1px solid #f1dfeb;box-shadow:0 8px 24px #5a3b6010;transition:.25s}
+.price-card:hover{transform:translateY(-5px);box-shadow:0 16px 30px #c36a9d20}
+.price-card h3{font-size:16px;line-height:1.4;margin-bottom:12px}
+.price-line{display:flex;align-items:center;gap:10px;margin-bottom:16px}.diamond{font-size:27px}
+.price{font-family:Montserrat,sans-serif;font-size:22px;font-weight:800;color:#9b6b2f}
+.order-price{width:100%;border:0;cursor:pointer;font-family:Poppins,sans-serif}
+
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo">YUZUUU <span>TOP UP</span></div>
+  <div class="nav-links">
+    <a href="#games">Games</a>
+    <a href="#promo">Promo</a>
+    <a href="#cara">Cara Order</a>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="hero-content">
+    <div class="badge">🎮 YOUR FAVORITE GAME TOP UP STORE</div>
+    <h1>YUZUUU<br><span class="gradient">TOP UP</span></h1>
+    <p><strong>Top Up Cepat, Aman, Murah, dan Terpercaya!</strong><br>Isi ulang game favoritmu dengan mudah dan nyaman. Saatnya push rank tanpa khawatir kehabisan diamond!</p>
+    <div class="btns">
+      <a class="btn btn-primary" href="#games">TOP UP SEKARANG ✦</a>
+      <a class="btn btn-light" href="#promo">LIHAT PROMO</a>
+    </div>
+  </div>
+</header>
+
+<section id="games">
+  <div class="section-title">
+    <h2>🎮 Game Populer</h2>
+    <p>Pilih game favoritmu dan lanjutkan ke pemesanan.</p>
+  </div>
+  <div class="games">
+    <div class="game-card"><div class="game-icon">⚔️</div><h3>Mobile Legends</h3><a class="mini-btn" href="#harga-ml" target="_blank">Top Up</a></div>
+    <div class="game-card"><div class="game-icon">🔥</div><h3>Free Fire</h3><a class="mini-btn" href="https://wa.me/6281321110410?text=Halo%20Yuzuuu%20Top%20Up%2C%20saya%20ingin%20top%20up%20Free%20Fire" target="_blank">Top Up</a></div>
+    <div class="game-card"><div class="game-icon">🔫</div><h3>PUBG Mobile</h3><a class="mini-btn" href="https://wa.me/6281321110410?text=Halo%20Yuzuuu%20Top%20Up%2C%20saya%20ingin%20top%20up%20PUBG%20Mobile" target="_blank">Top Up</a></div>
+    <div class="game-card"><div class="game-icon">🎯</div><h3>Valorant</h3><a class="mini-btn" href="https://wa.me/6281321110410?text=Halo%20Yuzuuu%20Top%20Up%2C%20saya%20ingin%20top%20up%20Valorant" target="_blank">Top Up</a></div>
+    <div class="game-card"><div class="game-icon">✨</div><h3>Genshin Impact</h3><a class="mini-btn" href="https://wa.me/6281321110410?text=Halo%20Yuzuuu%20Top%20Up%2C%20saya%20ingin%20top%20up%20Genshin%20Impact" target="_blank">Top Up</a></div>
+    <div class="game-card"><div class="game-icon">🚂</div><h3>Honkai: Star Rail</h3><a class="mini-btn" href="https://wa.me/6281321110410?text=Halo%20Yuzuuu%20Top%20Up%2C%20saya%20ingin%20top%20up%20Honkai%20Star%20Rail" target="_blank">Top Up</a></div>
+    <div class="game-card"><div class="game-icon">🧱</div><h3>Roblox</h3><a class="mini-btn" href="https://wa.me/6281321110410?text=Halo%20Yuzuuu%20Top%20Up%2C%20saya%20ingin%20top%20up%20Roblox" target="_blank">Top Up</a></div>
+    <div class="game-card"><div class="game-icon">👑</div><h3>Honor of Kings</h3><a class="mini-btn" href="https://wa.me/6281321110410?text=Halo%20Yuzuuu%20Top%20Up%2C%20saya%20ingin%20top%20up%20Honor%20of%20Kings" target="_blank">Top Up</a></div>
+  </div>
+</section>
+
+<section class="price-section" id="harga-ml">
+  <div class="price-wrapper">
+    <div class="price-header">
+      <div><h2>💎 Harga Diamond Mobile Legends</h2><p>Pilih nominal diamond yang kamu inginkan.</p></div>
+      <div class="price-note">⚡ Pengiriman Instan</div>
+    </div>
+    <div class="price-grid">
+      <div class="price-card"><h3>5 (5+0) Diamonds</h3><div class="price-line"><span class="diamond">💎</span><span class="price">Rp 1.900</span></div><button class="mini-btn order-price" data-item="5 (5+0) Diamonds - Rp 1.900">Pilih Nominal</button></div>
+      <div class="price-card"><h3>10 (10+0) Diamonds</h3><div class="price-line"><span class="diamond">💎</span><span class="price">Rp 3.900</span></div><button class="mini-btn order-price" data-item="10 (10+0) Diamonds - Rp 3.900">Pilih Nominal</button></div>
+      <div class="price-card"><h3>12 (11+1) Diamonds</h3><div class="price-line"><span class="diamond">💎</span><span class="price">Rp 4.000</span></div><button class="mini-btn order-price" data-item="12 (11+1) Diamonds - Rp 4.000">Pilih Nominal</button></div>
+      <div class="price-card"><h3>15 (15+0) Diamonds</h3><div class="price-line"><span class="diamond">💎</span><span class="price">Rp 4.900</span></div><button class="mini-btn order-price" data-item="15 (15+0) Diamonds - Rp 4.900">Pilih Nominal</button></div>
+      <div class="price-card"><h3>19 (17+2) Diamonds</h3><div class="price-line"><span class="diamond">💎</span><span class="price">Rp 6.550</span></div><button class="mini-btn order-price" data-item="19 (17+2) Diamonds - Rp 6.550">Pilih Nominal</button></div>
+      <div class="price-card"><h3>20 (18+2) Diamonds</h3><div class="price-line"><span class="diamond">💎</span><span class="price">Rp 6.900</span></div><button class="mini-btn order-price" data-item="20 (18+2) Diamonds - Rp 6.900">Pilih Nominal</button></div>
+      <div class="price-card"><h3>28 (25+3) Diamonds</h3><div class="price-line"><span class="diamond">💎</span><span class="price">Rp 9.000</span></div><button class="mini-btn order-price" data-item="28 (25+3) Diamonds - Rp 9.000">Pilih Nominal</button></div>
+      <div class="price-card"><h3>44 (40+4) Diamonds</h3><div class="price-line"><span class="diamond">💎</span><span class="price">Rp 13.700</span></div><button class="mini-btn order-price" data-item="44 (40+4) Diamonds - Rp 13.700">Pilih Nominal</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="features-wrap">
+  <div class="section-title"><h2>Kenapa Yuzuuu Top Up?</h2><p>Nyaman, cepat, dan siap menemani kebutuhan top up game kamu.</p></div>
+  <div class="features">
+    <div class="feature-card"><div class="feature-icon">⚡</div><h3>Proses Cepat</h3><p>Pesanan segera diproses setelah pembayaran dikonfirmasi.</p></div>
+    <div class="feature-card"><div class="feature-icon">💰</div><h3>Harga Terjangkau</h3><p>Pilihan top up dengan harga yang bersahabat.</p></div>
+    <div class="feature-card"><div class="feature-icon">🔒</div><h3>Aman & Terpercaya</h3><p>Transaksi dilakukan dengan proses yang jelas dan nyaman.</p></div>
+    <div class="feature-card"><div class="feature-icon">💖</div><h3>Pelayanan Ramah</h3><p>Butuh bantuan? Yuzuuu siap membantu dengan ramah.</p></div>
+    <div class="feature-card"><div class="feature-icon">🎮</div><h3>Banyak Pilihan Game</h3><p>Berbagai game populer tersedia untuk kebutuhanmu.</p></div>
+  </div>
+</section>
+
+<section class="promo" id="promo">
+  <div class="section-title">
+    <h2>✨ PROMO SPESIAL YUZUUU! ✨</h2>
+    <p>Jangan sampai kelewatan penawaran menarik dan promo terbatas!</p>
+  </div>
+  <div class="offer-grid">
+    <div class="offer"><strong>DISKON 💗</strong><span>Diskon untuk top up pilihan</span></div>
+    <div class="offer"><strong>BONUS 💎</strong><span>Bonus diamond pada promo tertentu</span></div>
+    <div class="offer"><strong>CASHBACK 💰</strong><span>Promo cashback terbatas</span></div>
+    <div class="offer"><strong>LIMITED ✦</strong><span>Promo hanya dalam waktu tertentu</span></div>
+  </div>
+</section>
+
+<section id="cara">
+  <div class="section-title"><h2>Cara Order</h2><p>Top up game favoritmu hanya dalam beberapa langkah.</p></div>
+  <div class="steps">
+    <div class="step-card"><div class="num">1</div><h3>Pilih Game</h3><p>Tentukan game yang ingin kamu top up.</p></div>
+    <div class="step-card"><div class="num">2</div><h3>Masukkan ID</h3><p>Berikan User ID atau data yang diperlukan.</p></div>
+    <div class="step-card"><div class="num">3</div><h3>Pilih Nominal</h3><p>Tentukan jumlah top up yang kamu inginkan.</p></div>
+    <div class="step-card"><div class="num">4</div><h3>Bayar</h3><p>Lakukan pembayaran sesuai instruksi.</p></div>
+    <div class="step-card"><div class="num">5</div><h3>Berhasil!</h3><p>Pesanan diproses dan kamu siap bermain!</p></div>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Mau Top Up? <span class="gradient">Yuzuuu Aja!</span></h2>
+  <p>Hubungi kami sekarang dan mulai top up game favoritmu.</p>
+  <a class="btn btn-primary" href="https://wa.me/6281321110410" target="_blank">ORDER SEKARANG 💬</a>
+</section>
+
+<footer>
+  <div><strong>YUZUUU TOP UP</strong><br>Your Favorite Game Top Up Store</div>
+  <div>
+    <a href="https://wa.me/6281321110410" target="_blank">WhatsApp</a>
+    <a href="https://instagram.com/" target="_blank">Instagram</a>
+  </div>
+  <div>© <span id="year"></span> Yuzuuu Top Up. All Rights Reserved.</div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+document.querySelectorAll('a[href^="#"]').forEach(link=>{
+  link.addEventListener('click',e=>{
+    const target=document.querySelector(link.getAttribute('href'));
+    if(target){e.preventDefault();target.scrollIntoView({behavior:'smooth'});}
+  });
+});
+
+document.querySelectorAll('.order-price').forEach(button=>{
+  button.addEventListener('click',()=>{
+    const item=button.dataset.item;
+    const message=`Halo Yuzuuu Top Up! Saya ingin top up Mobile Legends dengan nominal ${item}.`;
+    window.open('https://wa.me/6281321110410?text='+encodeURIComponent(message),'_blank');
+  });
+});
+
+</script>
+</body>
+</html>
